@@ -1,0 +1,16 @@
+Asset,Comparison,DM Statistic,DM p-value,DM Significant (< 0.05),Wilcoxon Stat,Wilcoxon p-value,Wilcoxon Significant (< 0.05)
+BTC,Model A vs ModelB,33.3668,0.0,Yes,11706.5,0.0,Yes
+BTC,Model A vs ModelC,19.1624,0.0,Yes,75801.5,0.0,Yes
+BTC,Model A vs ModelD,21.6074,0.0,Yes,1.0,0.0,Yes
+BTC,Model A vs ModelE,39.9111,0.0,Yes,0.0,0.0,Yes
+BTC,Model A vs ModelF,N/A,N/A,N/A,216.0,0.0,Yes
+ETH,Model A vs ModelB,8.8763,0.0,Yes,8.0,0.0,Yes
+ETH,Model A vs ModelC,6.1811,0.0,Yes,26.0,0.0,Yes
+ETH,Model A vs ModelD,2.8443,0.0045,Yes,59271.0,0.0,Yes
+ETH,Model A vs ModelE,-190.3506,0.0,Yes,0.0,0.0,Yes
+ETH,Model A vs ModelF,N/A,N/A,N/A,31.0,0.0,Yes
+SOL,Model A vs ModelB,-51.3982,0.0,Yes,182.0,0.0,Yes
+SOL,Model A vs ModelC,-82.0136,0.0,Yes,182.0,0.0,Yes
+SOL,Model A vs ModelD,-26.2748,0.0,Yes,24.0,0.0,Yes
+SOL,Model A vs ModelE,-161.7259,0.0,Yes,0.0,0.0,Yes
+SOL,Model A vs ModelF,N/A,N/A,N/A,209.0,0.0,Yes

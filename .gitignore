@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# C extensions
+*.so
+
+# Models and Checkpoints
+models/
+*.ckpt
+
+# Data
+data/raw/
+data/processed/
+*.parquet
+*.csv
+!assets/*.csv
+
+# SQLite databases
+*.db
+*.sqlite
+
+# Virtual environments
+.env
+venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# IPython Notebook
+.ipynb_checkpoints

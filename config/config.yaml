@@ -1,0 +1,35 @@
+# Data Configuration
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  assets: ["BTCUSDT", "ETHUSDT", "SOLUSDT"]
+  interval: "15m"
+  start_date: "1 Jan 2020"
+  end_date: "31 Dec 2024"
+
+# Model Configuration
+model:
+  learning_rate: 0.00242580675900325
+  hidden_size: 64
+  attention_head_size: 4
+  dropout: 0.2087264076384694
+  hidden_continuous_size: 8
+  max_encoder_length: 512
+  max_prediction_length: 1
+
+# Loss Function Configuration (Prospect Theory)
+loss:
+  delta: 0.015
+  loss_aversion_lambda: 2.25
+
+# Training Configuration
+training:
+  batch_size: 64
+  max_epochs: 50
+  gradient_clip_val: 0.1
+  patience: 5
+
+# Experiment configurations
+experiments:
+  lambda_sweep: [1.0, 1.5, 2.0, 2.25, 2.5, 3.0]
+  window_sweep: [64, 128, 256, 512, 1024]

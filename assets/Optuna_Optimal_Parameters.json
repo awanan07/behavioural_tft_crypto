@@ -1,0 +1,8 @@
+{
+    "learning_rate": 0.00242580675900325,
+    "hidden_size": 64,
+    "attention_head_size": 4,
+    "dropout": 0.2087264076384694,
+    "hidden_continuous_size": 8,
+    "best_val_loss": 3.704295068018837e-06
+}
